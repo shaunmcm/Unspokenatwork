@@ -413,3 +413,7 @@ Niche-adapted templates:
   23 Before you quit anything, check these 3 things.
   24 If you only learn one thing about being stuck at a job from me, make it this one.
 Captions keep the same flow: pay off the hook first, one real detail, one small step, EXIT CTA, share line, 5 hashtags.
+
+## NOV 29 — CAPTION LINT (after banned patterns slipped through Nov 22-28)
+Before sending ANY caption, save it to captions/<date>_<name>.txt and run: python3 lint_caption.py captions/<date>_<name>.txt
+Rewrite until it prints CLEAN (lines marked "check" may stay only if they are true for Shaun / the figure). Never send a caption that fails.
