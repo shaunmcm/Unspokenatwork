@@ -417,3 +417,7 @@ Captions keep the same flow: pay off the hook first, one real detail, one small 
 ## NOV 29 — CAPTION LINT (after banned patterns slipped through Nov 22-28)
 Before sending ANY caption, save it to captions/<date>_<name>.txt and run: python3 lint_caption.py captions/<date>_<name>.txt
 Rewrite until it prints CLEAN (lines marked "check" may stay only if they are true for Shaun / the figure). Never send a caption that fails.
+
+## NOV 29, 8 PM — FILE SIZE FIX (user couldn't download a Reel)
+Reels were 57-101 MB (grain + crf 19). photo_reel.py now encodes crf 23, maxrate 7M, High@4.1 -> about 2-4 MB per Reel.
+Before sending, check the MP4 is under 15 MB; if not, re-encode.

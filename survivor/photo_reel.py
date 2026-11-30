@@ -25,6 +25,6 @@ vf = (f"[0:v]scale=4320:7680:force_original_aspect_ratio=increase,crop=4320:7680
       f"[b][1:v]overlay=0:0,format=yuv420p[v]")
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", src, "-i", ov, "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
                 "-filter_complex", vf, "-map", "[v]", "-map", "2:a", "-t", str(secs), "-c:v", "libx264",
-                "-preset", "medium", "-crf", "19", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out],
+                "-preset", "medium", "-crf", "23", "-maxrate", "7M", "-bufsize", "14M", "-profile:v", "high", "-level", "4.1", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out],
                check=True)
 print(out, secs, "s")
