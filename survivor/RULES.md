@@ -421,3 +421,7 @@ Rewrite until it prints CLEAN (lines marked "check" may stay only if they are tr
 ## NOV 29, 8 PM — FILE SIZE FIX (user couldn't download a Reel)
 Reels were 57-101 MB (grain + crf 19). photo_reel.py now encodes crf 23, maxrate 7M, High@4.1 -> about 2-4 MB per Reel.
 Before sending, check the MP4 is under 15 MB; if not, re-encode.
+
+## Dec 9 PHOTO NOTES
+- 4c0a4977 shows a Target logo bottom-left: do not use uncropped.
+- 4a62c667_top and 0e35415e_sky are the same scene: count them together.
