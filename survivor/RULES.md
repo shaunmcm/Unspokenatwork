@@ -434,4 +434,7 @@ From now on:
 - At least 1 of the 2 daily Reels is built to be SENT: funny/relatable call-out a guy would DM to his buddy ("the guy at your job who..."). Humor family or a light Relatability/Mind Reading take. No heavy stat on that one.
 - CAPTIONS: 60-120 words (user keeps asking for shorter). Hook payoff, one detail, one small step, CTA, share line, 5 hashtags.
 - Remind the user (once a week, not daily) of the 3 levers only he can pull: post one Reel a week as a Trial Reel, film 5-10 s clips of his real day (truck, time clock, boots, break room) to replace scenery, and record his voice for 2-3 Reels a week.
-- STAGED REVEAL (Dec 10): render every Reel with STAGED=1 (line 1 at 0 s, line 2 at 2.4 s, "Read the caption." at 5.2 s, 8.2 s total): STAGED=1 TEXT_Y=0.50 python3 photo_reel.py ... Check frames at 0.5 s, 3.5 s and 6.5 s.
+- NO STAGED REVEAL (user, Dec 10 8:41 PM: "people decide whether to scroll within 1-2 seconds"). ALL text is on screen from frame 1. Never use STAGED=1.
+- FORMATS (Dec 10): rotate so the feed doesn't look like one template. At least 1 of the 2 daily Reels uses notif_reel.py: a generic phone-notification card (sender "Boss", "Work", "Manager", "Shift Lead"; a short real-sounding text under 30 characters, no brand names) above 2 short hook lines + "Read the caption.", all visible from frame 1, 7 s:
+  python3 notif_reel.py photos/<file> "Boss" "can you come in tomorrow? 🙏" "<line1>\n<line2>\nRead the caption." ready/<date>_<name>_reel.mp4
+  The other Reel uses photo_reel.py with the short text rules above.
