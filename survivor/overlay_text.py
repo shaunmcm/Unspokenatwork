@@ -13,7 +13,9 @@ VIDEO_EXT = {".mov", ".mp4", ".m4v", ".webm"}
 
 
 def overlay_png(text, w, h, path):
-    paras = "".join(f"<p><span>{html.escape(p.strip())}</span></p>" for p in text.split("\\n") if p.strip())
+    vis = int(os.environ.get('VISIBLE', '99'))  # staged reveal: lines after this count are laid out but hidden
+    lines = [p.strip() for p in text.split("\\n") if p.strip()]
+    paras = "".join(f"<p{' style=\"visibility:hidden\"' if i >= vis else ''}><span>{html.escape(p)}</span></p>" for i, p in enumerate(lines))
     top = float(os.environ.get('TEXT_Y', 0.48 if h > 1500 else 0.50))
     serif = os.environ.get('FONT', 'serif') == 'serif'  # user, Nov 11: serif font on photo Reels ("more authentic")
     fam = "Lora" if serif else "Inter"
