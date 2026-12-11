@@ -425,3 +425,12 @@ Before sending, check the MP4 is under 15 MB; if not, re-encode.
 ## Dec 9 PHOTO NOTES
 - 4c0a4977 shows a Target logo bottom-left: do not use uncropped.
 - 4a62c667_top and 0e35415e_sky are the same scene: count them together.
+
+## Dec 10 VIEWS FIX (user: "all my posts get 300-400 views, I want them higher")
+Diagnosis: 300-400 views = the Reel only reaches its first small test group and fails it (low watch time %, almost no sends). Our Reels are 12-15 s of a still photo with ~40 words of text: viewers read it in 3-4 s and swipe, and Instagram shows "mostly text" Reels less.
+From now on:
+- ON-SCREEN: line 1 max 12 words, line 2 max 10 words, line 3 "Read the caption." (about 25 words total). Reel lands at 7-9 s so people finish it and it loops.
+- One idea per Reel. If it needs a stat, the stat goes in the caption, not on screen (unless the stat IS the hook and fits in 10 words).
+- At least 1 of the 2 daily Reels is built to be SENT: funny/relatable call-out a guy would DM to his buddy ("the guy at your job who..."). Humor family or a light Relatability/Mind Reading take. No heavy stat on that one.
+- CAPTIONS: 60-120 words (user keeps asking for shorter). Hook payoff, one detail, one small step, CTA, share line, 5 hashtags.
+- Remind the user (once a week, not daily) of the 3 levers only he can pull: post one Reel a week as a Trial Reel, film 5-10 s clips of his real day (truck, time clock, boots, break room) to replace scenery, and record his voice for 2-3 Reels a week.
