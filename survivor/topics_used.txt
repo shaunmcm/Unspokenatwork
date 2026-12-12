@@ -105,3 +105,5 @@ NOTE 2026-11-23: photo supply low; every photo now used within 14 days
 2026-12-11 DAILY REEL 1 (REACH, HUMOR/CALL-OUT, notif_reel "Manager: quick question 🙂") shift ended 2 minutes ago, never a quick question; no stat; no figure; photo 2fb17095 (reuse, oldest)
 2026-12-11 DAILY REEL 2 (CONVERT, MISCONCEPTION) promotion won't fix how you feel about the job (Hint App Aug 2026, 13,742 workers: 58% would turn down a promotion tied to after-hours messages); no figure; photo deae7663 (reuse, oldest)
 2026-12-10 EXAMPLES (not daily; user may post): EXAMPLE_paycheck_guy (photo ca409145), EXAMPLE_boss_text (notif, photo 1e9db5bb)
+2026-12-12 DAILY REEL 1 (REACH, RELATABILITY "nobody prepares you", notif_reel "Shift Lead: anyone able to cover sunday?") Saturday night group text, 8 guys read it nobody replies; no stat; no figure; photo 8c174b48 (reuse, oldest; parking lot)
+2026-12-12 DAILY REEL 2 (CONVERT, LABELING "if [problem], look at") weekends disappearing, boss plans your Saturday (Owl Labs State of Hybrid Work 2026: 74% work some on Sunday, 21% full/near-full day); no figure; photo 01c73b01 (reuse, oldest)
